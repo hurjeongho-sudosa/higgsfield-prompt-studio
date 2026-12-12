@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self';">
+<title>Higgsfield Prompt Studio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Higgsfield Prompt Studio
+  Copyright 2026 광교슬리피. All rights reserved.
+-->
+<div class="wrap">
+
+  <header>
+    <div>
+      <p class="eyebrow">Surreal mid-century editorial illustration · slot series</p>
+      <h1>초현실 에디토리얼 작업대</h1>
+    </div>
+    <div class="head-actions">
+      <select id="proj-list" aria-label="저장된 프로젝트"><option value="">저장된 프로젝트…</option></select>
+      <button id="btn-save">저장</button>
+    </div>
+  </header>
+
+  <div class="deck">
+    <div class="col">
+
+      <section>
+        <h2 class="sec">기본 슬롯</h2>
+        <p class="sec-note">항상 프롬프트에 들어갑니다.</p>
+        <div class="rollbar">
+          <button class="primary" id="roll-all">잠기지 않은 슬롯 전부 다시</button>
+          <span class="lockline" id="lockline">고정된 슬롯 없음</span>
+        </div>
+        <div class="slots">
+
+          <div class="slot" id="slot-place">
+            <div class="slot-top"><span class="slot-name">배경<span class="pin">고정</span></span><span class="slot-token">{PLACE}</span></div>
+            <p class="slot-val" id="v-place">—</p>
+            <div class="slot-ctrl">
+              <select id="sel-place" aria-label="배경 선택"></select>
+              <button id="lock-place">잠금</button>
+              <button id="roll-place">다시</button>
+            </div>
+            <div class="slot-ctrl mt">
+              <input type="text" id="custom-place" aria-label="배경 직접 입력" placeholder="직접 입력 — on the deck of a sinking ocean liner">
+            </div>
+          </div>
+
+          <div class="slot" id="slot-companion">
+            <div class="slot-top"><span class="slot-name">동반 대상<span class="pin">고정</span></span><span class="slot-token">{COMPANION}</span></div>
+            <p class="slot-val" id="v-companion">—</p>
+            <div class="slot-ctrl">
+              <select id="sel-companion" aria-label="동반 대상 선택"></select>
+              <button id="lock-companion">잠금</button>
+              <button id="roll-companion">다시</button>
+            </div>
+            <div class="slot-ctrl mt">
+              <input type="text" id="custom-companion" aria-label="동반 대상 직접 입력" placeholder="직접 입력 — an oversized mechanical butterfly">
+            </div>
+          </div>
+
+          <div class="slot" id="slot-palette">
+            <div class="slot-top"><span class="slot-name">색 팔레트<span class="pin">고정</span></span><span class="slot-token">{PALETTE}</span></div>
+            <div class="pal">
+              <input type="text" id="c1" aria-label="첫째 색">
+              <input type="text" id="c2" aria-label="둘째 색">
+              <input type="text" id="c3" aria-label="셋째 색">
+            </div>
+            <div class="slot-ctrl mt">
+              <button id="lock-palette">잠금</button>
+              <button id="roll-palette">다시</button>
+              <button id="pal-orig">원본 red · green · blue</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section>
+        <h2 class="sec">선택 슬롯</h2>
+        <p class="sec-note">켤 때만 들어갑니다. 표정은 원본의 <code>deadpan expressions</code>를 <b>대체</b>하고, 나머지는 삽입됩니다.</p>
+        <div class="slots" id="optional-slots"></div>
+      </section>
+
+      <section>
+        <h2 class="sec">프롬프트에 넣지 말 것</h2>
+        <p class="sec-note">Higgsfield UI에서 직접 지정합니다.</p>
+        <div class="setcard"><dl id="settings"></dl></div>
+      </section>
+
+    </div>
+
+    <div class="col">
+      <section>
+        <h2 class="sec">완성 프롬프트</h2>
+        <p class="sec-note">주황은 기본 슬롯, 초록은 선택 슬롯입니다.</p>
+        <div class="out">
+          <div class="out-bar">
+            <span class="out-meta" id="meta">—</span>
+            <div class="btns">
+              <button id="toggle-ratio">세로 문구 넣기</button>
+              <button class="primary" id="copy-main">복사</button>
+            </div>
+          </div>
+          <div class="out-body" id="preview"></div>
+          <div class="ko-bar">
+            <span class="ko-label">한글 뜻</span>
+            <button id="copy-ko">한글 복사</button>
+          </div>
+          <div class="out-ko" id="preview-ko"></div>
+        </div>
+        <div class="hints" id="hints"></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="batch">
+    <div class="batch-head">
+      <h2 class="sec bare">변주 묶음</h2>
+      <div class="btns">
+        <label class="use"><input type="checkbox" id="vary-mood"> 분위기도 함께 변주</label>
+        <button id="gen-6">6개 뽑기</button>
+        <button id="gen-12">12개 뽑기</button>
+        <button id="copy-all">전체 복사</button>
+        <button id="export-txt">txt 내보내기</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <footer id="footer">Copyright 2026 광교슬리피. All rights reserved.</footer>
+</div>
+
+<div class="toast" id="toast">복사됨</div>
+
+<script src="../src/engine/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

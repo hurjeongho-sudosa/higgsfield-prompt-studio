@@ -1,0 +1,58 @@
+{
+  "name": "higgsfield-prompt-studio",
+  "productName": "Higgsfield Prompt Studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "검증된 프롬프트 템플릿의 슬롯만 갈아 끼워 이미지 생성 프롬프트 변주를 만드는 데스크톱 도구",
+  "author": "광교슬리피",
+  "copyright": "Copyright 2026 광교슬리피. All rights reserved.",
+  "license": "UNLICENSED",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/engine.test.js && node test/render-check.js",
+    "dist": "node build/dist.js",
+    "build:web": "node build/web.js",
+    "smoke": "node test/smoke.js"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "kr.hurs.promptstudio",
+    "productName": "Higgsfield Prompt Studio",
+    "copyright": "Copyright 2026 광교슬리피. All rights reserved.",
+    "files": [
+      "electron/**",
+      "renderer/**",
+      "src/**",
+      "data/**",
+      "LICENSE",
+      "README.md"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Higgsfield Prompt Studio",
+      "menuCategory": false,
+      "differentialPackage": false,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "HiggsfieldPromptStudio-Setup-${version}.exe"
+    },
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    }
+  }
+}

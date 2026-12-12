@@ -1,0 +1,142 @@
+{
+  "id": "surreal-editorial-v1",
+  "name": "초현실 미드센추리 에디토리얼",
+  "copyright": "Copyright 2026 광교슬리피. All rights reserved.",
+  "verifiedOn": "2026-08-23",
+  "note": "Higgsfield에서 생성 검증된 원본 프롬프트. 슬롯은 {NAME} 형태로 표기한다.",
+  "opening": "Surreal mid-century editorial illustration of an eccentric version of the person in the photo and {COMPANION} {PLACE}{ATMOSPHERE}",
+  "openingKo": "{PLACE}에서 {ATMOSPHERE}사진 속 인물을 기이하게 변주한 모습과 {COMPANION} 함께 있는 초현실 미드센추리 에디토리얼 일러스트",
+  "clauses": [
+    "elongated proportions",
+    "exaggerated narrow faces",
+    "{EXPRESSION}",
+    "oversized accessories",
+    "bizarre fashionable atmosphere",
+    "painterly brush textures",
+    "distorted anatomy",
+    "subtle lowbrow surrealism",
+    "sophisticated absurdity",
+    "{PALETTE}",
+    "expressive oil-painted strokes",
+    "fashionable vintage clothing",
+    "dramatic jewelry and eyewear",
+    "{CROWD}",
+    "{ENERGY}",
+    "{LIGHTING}",
+    "cinematic composition",
+    "textured painted background",
+    "contemporary art gallery meets 1960s Riviera illustration",
+    "highly stylized editorial aesthetic",
+    "{EXTRA}",
+    "{RATIO}"
+  ],
+  "ko": {
+    "elongated proportions": "길게 늘인 비율",
+    "exaggerated narrow faces": "과장되게 좁은 얼굴",
+    "oversized accessories": "과장되게 큰 액세서리",
+    "bizarre fashionable atmosphere": "기묘하고 패셔너블한 분위기",
+    "painterly brush textures": "회화적인 붓 질감",
+    "distorted anatomy": "왜곡된 인체 비례",
+    "subtle lowbrow surrealism": "은근한 로우브로 초현실주의",
+    "sophisticated absurdity": "세련된 부조리",
+    "expressive oil-painted strokes": "표현적인 유화 붓터치",
+    "fashionable vintage clothing": "패셔너블한 빈티지 의상",
+    "dramatic jewelry and eyewear": "과감한 주얼리와 아이웨어",
+    "cinematic composition": "영화적 구도",
+    "textured painted background": "질감이 살아 있는 회화적 배경",
+    "contemporary art gallery meets 1960s Riviera illustration": "현대 미술관과 1960년대 리비에라 일러스트가 만난 화풍",
+    "highly stylized editorial aesthetic": "고도로 양식화된 에디토리얼 미학",
+    "deadpan expressions": "무표정",
+    "whimsical background characters softly blurred in distance": "멀리 부드럽게 흐려진 기묘한 배경 인물들",
+    "background figures softly blurred in the distance": "멀리 부드럽게 흐려진 배경 인물들",
+    "elegant café culture energy": "우아한 카페 문화의 공기",
+    "roaring stadium-concert energy": "함성이 터지는 스타디움 콘서트의 열기",
+    "grim battlefield tension": "음울한 전장의 긴장",
+    "packed-stadium roar": "만원 관중석의 함성",
+    "weightless deep-sea stillness": "무중력 같은 심해의 정적",
+    "vast weightless cosmic silence": "광막한 무중력 우주의 침묵",
+    "hushed concert-hall reverence": "숨죽인 연주회장의 경건함",
+    "restless neon-city electricity": "잠들지 않는 네온 도시의 전율",
+    "a roaring crowd softly blurred in the distance": "멀리 부드럽게 흐려진 환호하는 관중",
+    "distant silhouettes of soldiers softly blurred in the smoke": "연기 속에 부드럽게 흐려진 병사들의 실루엣",
+    "packed bleachers softly blurred in the distance": "멀리 부드럽게 흐려진 만원 관중석",
+    "schools of fish drifting softly in the distance": "멀리 부드럽게 흘러가는 물고기 떼",
+    "distant planets and slow-tumbling debris": "멀리 떠 있는 행성들과 천천히 구르는 잔해",
+    "a hushed audience softly blurred in the darkened seats": "어두운 객석에 부드럽게 흐려진 숨죽인 청중",
+    "passersby softly blurred in the neon haze": "네온 안개 속에 부드럽게 흐려진 행인들",
+    "vertical composition": "세로 구도"
+  },
+  "defaults": {
+    "EXPRESSION": "deadpan expressions",
+    "ENERGY": "elegant café culture energy",
+    "CROWD": "whimsical background characters softly blurred in distance",
+    "NEUTRAL_CROWD": "background figures softly blurred in the distance",
+    "RATIO": "vertical composition"
+  },
+  "slots": [
+    {
+      "key": "PLACE",
+      "mode": "substitute",
+      "label": "배경",
+      "source": "places",
+      "allowCustom": true
+    },
+    {
+      "key": "COMPANION",
+      "mode": "substitute",
+      "label": "동반 대상",
+      "source": "companions",
+      "dependsOn": "PLACE",
+      "allowCustom": true
+    },
+    {
+      "key": "PALETTE",
+      "mode": "substitute",
+      "label": "색 팔레트",
+      "source": "palette",
+      "allowCustom": true
+    },
+    {
+      "key": "ATMOSPHERE",
+      "mode": "insert",
+      "label": "날씨·분위기",
+      "source": "atmospheres",
+      "optional": true,
+      "allowCustom": true
+    },
+    {
+      "key": "EXPRESSION",
+      "mode": "replace",
+      "label": "표정·감정",
+      "source": "expressions",
+      "optional": true,
+      "allowCustom": true,
+      "replaces": "deadpan expressions"
+    },
+    {
+      "key": "LIGHTING",
+      "mode": "insert",
+      "label": "시간대·조명",
+      "source": "lighting",
+      "optional": true,
+      "allowCustom": true
+    },
+    {
+      "key": "EXTRA",
+      "mode": "insert",
+      "label": "추가 문구",
+      "source": "freeText",
+      "optional": true,
+      "allowCustom": true
+    }
+  ],
+  "settings": {
+    "aspectRatio": "9:16",
+    "model": "Nano Banana Pro",
+    "resolution": "2K",
+    "batch": "4장",
+    "referenceImageRequired": true,
+    "note": "이 값들은 프롬프트 본문에 넣지 않는다. Higgsfield UI에서 직접 지정한다."
+  },
+  "paletteKo": "{COLORS} 지배하는 선명한 레트로 색 팔레트"
+}

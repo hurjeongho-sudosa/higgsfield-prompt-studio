@@ -1,0 +1,273 @@
+{
+  "copyright": "Copyright 2026 광교슬리피. All rights reserved.",
+  "version": "1.0.0",
+  "note": "앱 번들과 분리된 데이터. 이 파일만 교체해 배경·동반대상·분위기를 확장할 수 있다.",
+
+  "places": [
+    { "id": "marrakech-riad", "ko": "마라케시 리아드 안뜰 카페", "en": "a stylish Marrakech riad courtyard café",
+      "palette": ["crimson", "emerald green", "cobalt blue"], "hex": ["#C0392B", "#1E7A68", "#2A4B9B"],
+      "companions": [
+        { "ko": "페넥여우", "en": "a Fennec Fox" },
+        { "ko": "성장한 바바리원숭이", "en": "an elegantly dressed Barbary macaque" },
+        { "ko": "거대 사막거북", "en": "an oversized desert tortoise" } ] },
+
+    { "id": "istanbul-bosphorus", "ko": "이스탄불 보스포루스 찻집", "en": "a stylish Istanbul café overlooking the Bosphorus",
+      "palette": ["turquoise", "coral red", "antique gold"], "hex": ["#1E8A9B", "#D9553F", "#C9992E"],
+      "companions": [
+        { "ko": "앙고라 고양이", "en": "a long-haired Angora cat" },
+        { "ko": "후투티", "en": "a crested hoopoe bird" },
+        { "ko": "근엄한 펠리컨", "en": "a solemn pelican" } ] },
+
+    { "id": "lake-como", "ko": "코모 호수 테라스 카페", "en": "a stylish lakeside terrace café on Lake Como",
+      "palette": ["deep teal", "ivory cream", "vermilion"], "hex": ["#14605C", "#E8DFC8", "#CE3F26"],
+      "companions": [
+        { "ko": "이탈리안 그레이하운드", "en": "a slender Italian greyhound" },
+        { "ko": "도도한 백조", "en": "an imperious white swan" },
+        { "ko": "흰 공작", "en": "a white peacock" } ] },
+
+    { "id": "rio-beachfront", "ko": "리우데자네이루 해변 카페", "en": "a stylish beachfront café in Rio de Janeiro",
+      "palette": ["emerald green", "marigold yellow", "cobalt blue"], "hex": ["#1E7A4E", "#E0A32B", "#2A4B9B"],
+      "companions": [
+        { "ko": "진홍금강앵무", "en": "a scarlet macaw" },
+        { "ko": "큰부리새", "en": "a toco toucan" },
+        { "ko": "태연한 카피바라", "en": "an unbothered capybara" } ] },
+
+    { "id": "havana-colonial", "ko": "아바나 콜로니얼 카페", "en": "a stylish colonial café in Old Havana",
+      "palette": ["coral pink", "mint green", "mustard"], "hex": ["#D9634F", "#5FAF92", "#C9992E"],
+      "companions": [
+        { "ko": "오페라 장갑 낀 플라밍고", "en": "a flamingo in opera gloves" },
+        { "ko": "쿠바비단날개새", "en": "a Cuban trogon" },
+        { "ko": "보석 이구아나", "en": "a jewelled iguana" } ] },
+
+    { "id": "seoul-dabang", "ko": "1970년대 서울 다방", "en": "a stylish 1970s dabang tearoom in Seoul",
+      "palette": ["jade green", "persimmon orange", "ivory cream"], "hex": ["#2E7D6B", "#D2612C", "#E8DFC8"],
+      "companions": [
+        { "ko": "의인화된 두루미", "en": "an anthropomorphic white crane" },
+        { "ko": "까치", "en": "a Korean magpie" },
+        { "ko": "기품 있는 진돗개", "en": "a poised Jindo dog" } ] },
+
+    { "id": "kyoto-machiya", "ko": "교토 마치야 찻집", "en": "a stylish machiya tea house in Kyoto",
+      "palette": ["indigo", "moss green", "vermilion"], "hex": ["#2C3E70", "#5B7A4A", "#CE3F26"],
+      "companions": [
+        { "ko": "시바견", "en": "a stoic Shiba Inu" },
+        { "ko": "단정학", "en": "a red-crowned crane" },
+        { "ko": "공중에 뜬 거대 비단잉어", "en": "an oversized koi suspended in mid-air" } ] },
+
+    { "id": "paris-left-bank", "ko": "1960년대 파리 좌안 카페", "en": "a stylish Left Bank café in 1960s Paris",
+      "palette": ["burgundy", "olive green", "ivory"], "hex": ["#7A2B3A", "#6B7440", "#E8DFC8"],
+      "companions": [
+        { "ko": "줄무늬 스카프 프렌치 불도그", "en": "a French bulldog in a striped scarf" },
+        { "ko": "조형적인 흰 푸들", "en": "a sculpted white poodle" },
+        { "ko": "진주 목걸이 비둘기", "en": "a pigeon wearing a pearl necklace" } ] },
+
+    { "id": "mexico-roma", "ko": "멕시코시티 로마 지구 카페", "en": "a stylish café in the Roma district of Mexico City",
+      "palette": ["magenta", "cactus green", "cobalt blue"], "hex": ["#B02E6E", "#4E8B4A", "#2A4B9B"],
+      "companions": [
+        { "ko": "숄로이츠쿠인틀레", "en": "a Xoloitzcuintli dog" },
+        { "ko": "케찰", "en": "a resplendent quetzal" },
+        { "ko": "유리병 속 아홀로틀", "en": "an axolotl in a glass carafe" } ] },
+
+    { "id": "jaipur-pink", "ko": "자이푸르 핑크시티 카페", "en": "a stylish café in the pink city of Jaipur",
+      "palette": ["rose pink", "saffron", "peacock blue"], "hex": ["#CE5D7A", "#D99A24", "#1B6E8C"],
+      "companions": [
+        { "ko": "날개 편 인도공작", "en": "an Indian peacock in full display" },
+        { "ko": "비단옷 랑구르원숭이", "en": "a langur monkey in silk" },
+        { "ko": "미니어처 채색 코끼리", "en": "a miniature painted elephant" } ] },
+
+    { "id": "santorini-cliff", "ko": "산토리니 절벽 카페", "en": "a stylish cliffside café in Santorini",
+      "palette": ["aegean blue", "whitewash", "bougainvillea pink"], "hex": ["#1E5F9B", "#EDE7D8", "#C74B86"],
+      "companions": [
+        { "ko": "햇볕에 취한 에게해 고양이", "en": "a sun-drunk Aegean cat" },
+        { "ko": "작은 흰 당나귀", "en": "a small white donkey" },
+        { "ko": "외알안경 쓴 펠리컨", "en": "a pelican with a monocle" } ] },
+
+    { "id": "lisbon-alfama", "ko": "리스본 알파마 타일 카페", "en": "a stylish azulejo-tiled café in Alfama, Lisbon",
+      "palette": ["azulejo blue", "ochre", "oxblood"], "hex": ["#2A5C9B", "#C08A2E", "#7A2B24"],
+      "companions": [
+        { "ko": "보석 날개 제비", "en": "a swallow with jewelled wings" },
+        { "ko": "이베리아 스라소니", "en": "an Iberian lynx" },
+        { "ko": "도자기 무늬 수탉", "en": "a ceramic-patterned rooster" } ] },
+
+    { "id": "vienna-kaffeehaus", "ko": "빈 카페하우스", "en": "a stylish Viennese Kaffeehaus",
+      "palette": ["bottle green", "gilt gold", "claret"], "hex": ["#14523F", "#C9992E", "#7A2233"],
+      "companions": [
+        { "ko": "미니어처 리피자너 망아지", "en": "a miniature Lipizzaner foal" },
+        { "ko": "흰 까마귀", "en": "a white raven" },
+        { "ko": "벨벳 목줄 보르조이", "en": "a borzoi in a velvet collar" } ] },
+
+    { "id": "ginza-kissaten", "ko": "1960년대 긴자 킷사텐", "en": "a stylish 1960s kissaten in Ginza, Tokyo",
+      "palette": ["amber", "smoke grey", "crimson"], "hex": ["#C48A2A", "#6E7273", "#B02E33"],
+      "companions": [
+        { "ko": "맞춤 코트 입은 일본원숭이", "en": "a Japanese macaque in a tailored coat" },
+        { "ko": "가죽가방 든 너구리", "en": "a tanuki with a leather satchel" },
+        { "ko": "기계식 나비 떼", "en": "a swarm of mechanical butterflies" } ] },
+
+    { "id": "cartagena-walled", "ko": "카르타헤나 성벽도시 카페", "en": "a stylish walled-city café in Cartagena",
+      "palette": ["papaya orange", "palm green", "sea blue"], "hex": ["#D9702C", "#3E8B52", "#1E7A9B"],
+      "companions": [
+        { "ko": "큰부리새", "en": "a toco toucan" },
+        { "ko": "선글라스 쓴 나무늘보", "en": "a sloth in sunglasses" },
+        { "ko": "홍따오기", "en": "a scarlet ibis" } ] },
+
+    { "id": "tangier-rooftop", "ko": "탕헤르 옥상 카페", "en": "a stylish rooftop café in Tangier",
+      "palette": ["burnt sienna", "sea green", "indigo"], "hex": ["#B0522A", "#2E8B72", "#2C3E70"],
+      "companions": [
+        { "ko": "바바리원숭이", "en": "a Barbary macaque" },
+        { "ko": "사막왕도마뱀", "en": "a desert monitor lizard" },
+        { "ko": "거대 잠자리", "en": "an oversized iridescent dragonfly" } ] },
+
+    { "id": "concert-stage", "ko": "콘서트 무대", "prep": "on", "en": "a floodlit concert stage",
+      "palette": ["electric magenta", "deep violet", "stage gold"], "hex": ["#C7297E", "#4B2A8C", "#D9A32B"],
+      "energy": "roaring stadium-concert energy", "crowd": "a roaring crowd softly blurred in the distance",
+      "companions": [
+        { "ko": "기타 헤드에 앉은 흰 앵무", "en": "a white cockatoo perched on a guitar headstock" },
+        { "ko": "헤드폰 낀 원숭이", "en": "a monkey in oversized headphones" },
+        { "ko": "조명을 도는 거대 나방", "en": "an oversized luna moth circling the stage lights" } ] },
+
+    { "id": "battlefield", "ko": "전쟁터", "prep": "in the middle of", "en": "a smoke-choked battlefield", "heavy": true,
+      "palette": ["ash grey", "blood crimson", "olive drab"], "hex": ["#6B6862", "#8C2224", "#5A5F3A"],
+      "energy": "grim battlefield tension", "crowd": "distant silhouettes of soldiers softly blurred in the smoke",
+      "companions": [
+        { "ko": "전서구", "en": "a war-messenger pigeon with a brass capsule" },
+        { "ko": "갑주 두른 군마", "en": "an armoured warhorse" },
+        { "ko": "붕대 감은 군견", "en": "a bandaged field dog" } ] },
+
+    { "id": "baseball-stadium", "ko": "야구장", "prep": "on", "en": "the infield of a floodlit baseball stadium",
+      "palette": ["grass green", "clay orange", "stadium white"], "hex": ["#3E7A3A", "#C4663A", "#E8E4D8"],
+      "energy": "packed-stadium roar", "crowd": "packed bleachers softly blurred in the distance",
+      "companions": [
+        { "ko": "배트 둘러멘 너구리", "en": "a raccoon shouldering a baseball bat" },
+        { "ko": "포수 미트 낀 골든리트리버", "en": "a golden retriever wearing a leather catching mitt" },
+        { "ko": "파울폴 위 거대 매", "en": "an oversized hawk perched on the foul pole" } ] },
+
+    { "id": "underwater", "ko": "바다 속", "prep": "", "en": "deep underwater among towering coral",
+      "palette": ["abyss blue", "coral pink", "bioluminescent teal"], "hex": ["#17408B", "#D9628A", "#2FB6A8"],
+      "energy": "weightless deep-sea stillness", "crowd": "schools of fish drifting softly in the distance",
+      "companions": [
+        { "ko": "샹들리에 같은 해파리", "en": "a chandelier-like jellyfish" },
+        { "ko": "진주 반지 낀 문어", "en": "an octopus wearing pearl rings" },
+        { "ko": "거대 해마", "en": "an oversized seahorse" } ] },
+
+    { "id": "open-space", "ko": "우주 공간", "prep": "", "en": "adrift in open space beside a derelict station",
+      "palette": ["void black", "nebula violet", "solar gold"], "hex": ["#1A1830", "#6B3A9B", "#D9A32B"],
+      "energy": "vast weightless cosmic silence", "crowd": "distant planets and slow-tumbling debris",
+      "companions": [
+        { "ko": "놋쇠 잠수헬멧 쓴 고양이", "en": "a cat in a brass diving-bell helmet" },
+        { "ko": "태엽 장치 새", "en": "a clockwork bird" },
+        { "ko": "투명한 우주 해파리", "en": "a translucent drifting space-jellyfish" } ] },
+
+    { "id": "piano-hall", "ko": "피아노 연주회장", "prep": "on", "en": "the stage of a gilded piano recital hall",
+      "palette": ["ebony black", "gilt gold", "ivory"], "hex": ["#1C1A18", "#C9992E", "#E8DFC8"],
+      "energy": "hushed concert-hall reverence", "crowd": "a hushed audience softly blurred in the darkened seats",
+      "companions": [
+        { "ko": "피아노 뚜껑 위 흰 공작", "en": "a white peacock draped over the piano lid" },
+        { "ko": "건반에 잠든 검은 고양이", "en": "a black cat asleep on the keys" },
+        { "ko": "의자 옆에 앉은 백조", "en": "a swan folded beside the piano bench" } ] },
+
+    { "id": "neon-downtown", "ko": "네온 휘황한 도심", "prep": "on", "en": "a rain-slick street in a neon-drenched downtown",
+      "palette": ["neon magenta", "cyan", "electric blue"], "hex": ["#E0338C", "#22C7D6", "#2A4B9B"],
+      "energy": "restless neon-city electricity", "crowd": "passersby softly blurred in the neon haze",
+      "companions": [
+        { "ko": "공중을 헤엄치는 네온 잉어", "en": "a neon-lit koi swimming through the air" },
+        { "ko": "크롬 로봇 개", "en": "a chrome robot dog" },
+        { "ko": "네온 후광 두른 거대 나방", "en": "an oversized moth haloed by neon" } ] }
+  ],
+
+  "universalCompanions": [
+    { "ko": "거대 잠자리", "en": "an oversized iridescent dragonfly" },
+    { "ko": "기계식 나비 떼", "en": "a swarm of mechanical butterflies" },
+    { "ko": "도자기 흰 토끼", "en": "a porcelain white rabbit" },
+    { "ko": "미니어처 기린", "en": "a miniature giraffe" },
+    { "ko": "꽃으로 이루어진 생명체", "en": "a creature made entirely of blossoms" }
+  ],
+
+  "atmospheres": [
+    { "ko": "비 내리는 어두운 저녁", "en": "on a dark rainy evening, rain streaking the windows, wet reflective surfaces", "tags": ["desaturating"] },
+    { "ko": "눈보라 치는 추운 겨울", "en": "in the middle of a howling snowstorm, snow piling against the windows, bitter winter light", "tags": ["desaturating"] },
+    { "ko": "천둥번개 치는 밤", "en": "during a thunderstorm at night, lightning flashing through the windows", "tags": ["desaturating", "light-source"] },
+    { "ko": "짙은 안개에 잠긴", "en": "wrapped in dense drifting fog, silhouettes muted and half-erased", "tags": ["desaturating"] },
+    { "ko": "장맛비 쏟아지는 습한 오후", "en": "during a long monsoon downpour, humid air, water dripping from the awnings", "tags": ["desaturating"] },
+    { "ko": "모래폭풍이 하늘을 지운", "en": "as a sandstorm blots out the sky beyond the windows", "tags": ["desaturating"] },
+    { "ko": "흐린 겨울 오후", "en": "on an overcast winter afternoon, flat diffused light", "tags": ["desaturating"] },
+    { "ko": "첫눈 내리는 저녁", "en": "on the evening of the first snowfall, soft flakes falling just outside", "tags": [] },
+    { "ko": "황금빛 노을이 쏟아지는", "en": "bathed in golden-hour light spilling across the room", "tags": ["light-source"] },
+    { "ko": "벚꽃 흩날리는 봄", "en": "with cherry blossom petals drifting in through the open doors", "tags": [] },
+    { "ko": "한여름 무더위", "en": "in sweltering midsummer heat, the air shimmering, ceiling fans turning slowly", "tags": [] },
+    { "ko": "열대 소나기 갠 직후", "en": "just after a sudden tropical downpour, steam rising from the pavement", "tags": [] }
+  ],
+
+  "expressions": [
+    { "ko": "무표정 (원본)", "en": "deadpan expressions", "tags": ["baseline"] },
+    { "ko": "고뇌에 빠져 힘들어 하는", "en": "an anguished, tormented expression", "tags": ["strong-emotion"] },
+    { "ko": "승리에 기뻐하는", "en": "a triumphant, exhilarated expression, arms raised in victory", "tags": ["strong-emotion"] },
+    { "ko": "참을 수 없이 웃음이 터진", "en": "caught mid-laugh, helpless with laughter", "tags": ["strong-emotion"] },
+    { "ko": "눈물이 고인 채 버티는", "en": "eyes brimming with tears, barely holding it together", "tags": ["strong-emotion"] },
+    { "ko": "격노한", "en": "a furious, blazing expression", "tags": ["strong-emotion"] },
+    { "ko": "놀라 얼어붙은", "en": "a startled, frozen expression", "tags": ["strong-emotion"] },
+    { "ko": "몽환적으로 넋이 나간", "en": "a dreamy, faraway expression", "tags": [] },
+    { "ko": "오만하게 경멸하는", "en": "an imperious, disdainful expression", "tags": [] },
+    { "ko": "은밀히 미소짓는", "en": "a secretive half-smile", "tags": [] },
+    { "ko": "지쳐 체념한", "en": "an exhausted, resigned expression", "tags": [] },
+    { "ko": "도발적으로 응시하는", "en": "a provocative, unblinking stare", "tags": [] }
+  ],
+
+  "lighting": [
+    { "ko": "촛불 하나에 의지한", "en": "lit only by candlelight", "tags": ["light-source"] },
+    { "ko": "네온 간판 불빛에 잠긴", "en": "washed in the glow of neon signage", "tags": ["light-source"] },
+    { "ko": "차가운 새벽 푸른빛", "en": "in cold blue pre-dawn light", "tags": ["light-source"] },
+    { "ko": "따뜻한 백열등 아래", "en": "under warm tungsten lamplight", "tags": ["light-source"] },
+    { "ko": "강한 역광 실루엣", "en": "strongly backlit, the figures rimmed in light", "tags": ["light-source"] },
+    { "ko": "패션 스튜디오 하드라이트", "en": "under hard fashion-studio lighting with crisp shadows", "tags": ["light-source"] },
+    { "ko": "영화적 측면광", "en": "under dramatic cinematic side lighting", "tags": ["light-source"] },
+    { "ko": "깜빡이는 형광등", "en": "under flickering fluorescent light", "tags": ["light-source"] }
+  ],
+
+  "mutedPalette": ["storm grey", "deep slate teal", "faded crimson"],
+
+  "colorsKo": {
+    "red": "빨강", "green": "초록", "blue": "파랑",
+    "crimson": "진홍", "emerald green": "에메랄드 그린", "cobalt blue": "코발트 블루",
+    "turquoise": "터콰이즈", "coral red": "코럴 레드", "antique gold": "앤티크 골드",
+    "deep teal": "딥 틸", "ivory cream": "아이보리 크림", "vermilion": "버밀리언",
+    "marigold yellow": "메리골드 옐로", "coral pink": "코럴 핑크", "mint green": "민트 그린",
+    "mustard": "머스터드", "jade green": "제이드 그린", "persimmon orange": "감빛 주황",
+    "indigo": "인디고", "moss green": "모스 그린", "burgundy": "버건디",
+    "olive green": "올리브 그린", "ivory": "아이보리", "magenta": "마젠타",
+    "cactus green": "캑터스 그린", "rose pink": "로즈 핑크", "saffron": "사프란",
+    "peacock blue": "피콕 블루", "aegean blue": "에게해 블루", "whitewash": "화이트워시",
+    "bougainvillea pink": "부겐빌레아 핑크", "azulejo blue": "아줄레주 블루", "ochre": "오커",
+    "oxblood": "옥스블러드", "bottle green": "보틀 그린", "gilt gold": "길트 골드",
+    "claret": "클라레", "amber": "앰버", "smoke grey": "스모크 그레이",
+    "papaya orange": "파파야 오렌지", "palm green": "팜 그린", "sea blue": "시 블루",
+    "burnt sienna": "번트 시에나", "sea green": "시 그린",
+    "electric magenta": "일렉트릭 마젠타", "deep violet": "딥 바이올렛", "stage gold": "스테이지 골드",
+    "ash grey": "애시 그레이", "blood crimson": "블러드 크림슨", "olive drab": "올리브 드랩",
+    "grass green": "그래스 그린", "clay orange": "클레이 오렌지", "stadium white": "스타디움 화이트",
+    "abyss blue": "심해 블루", "bioluminescent teal": "발광 틸",
+    "void black": "보이드 블랙", "nebula violet": "네뷸라 바이올렛", "solar gold": "솔라 골드",
+    "ebony black": "에보니 블랙", "neon magenta": "네온 마젠타", "cyan": "시안",
+    "electric blue": "일렉트릭 블루", "storm grey": "스톰 그레이",
+    "deep slate teal": "딥 슬레이트 틸", "faded crimson": "바랜 크림슨"
+  },
+
+  "conflicts": [
+    { "id": "dark-vs-vivid", "level": "info", "fix": "muted",
+      "msg": "어두운 분위기가 비비드 팔레트를 누릅니다",
+      "detail": "폭우·눈보라·안개 계열은 채도를 떨어뜨립니다. 팔레트를 낮추면 결과가 훨씬 안정적입니다." },
+    { "id": "emotion-vs-absurdity", "level": "info",
+      "msg": "강한 감정과 원본의 냉담한 톤이 긴장합니다",
+      "detail": "표정은 대체했지만 sophisticated absurdity 는 남아 있습니다. 대비를 노린 게 아니라면 추가 문구로 눌러 주세요." },
+    { "id": "two-light-sources", "level": "warn",
+      "msg": "분위기와 조명이 각각 광원을 지정하고 있습니다",
+      "detail": "두 문구가 서로 다른 빛을 요구하면 모델이 하나를 임의로 버립니다. 한쪽을 끄는 편이 낫습니다." },
+    { "id": "heavy-place-vs-absurdity", "level": "warn",
+      "msg": "무거운 배경과 초현실 패션 톤이 부딪힙니다",
+      "detail": "전쟁터 같은 배경에 bizarre fashionable atmosphere 와 sophisticated absurdity 가 그대로 남아 있습니다. 의도한 대비가 아니라면 표정이나 팔레트를 조정하세요." },
+    { "id": "custom-place-no-energy", "level": "info",
+      "msg": "직접 입력한 배경에는 전용 정서 문구가 없습니다",
+      "detail": "목록 배경은 공간의 정서를 함께 들고 다닙니다. 직접 입력한 곳은 그 자리를 비웠으니 필요하면 추가 문구에 적으세요. 전치사도 직접 써야 합니다." },
+    { "id": "extra-empty", "level": "warn",
+      "msg": "추가 문구가 비어 있습니다",
+      "detail": "체크만 되어 있고 내용이 없어 프롬프트에 아무것도 들어가지 않습니다." }
+  ]
+}
